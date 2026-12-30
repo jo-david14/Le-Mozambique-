@@ -1,0 +1,159 @@
+district,province,pluie_normale_mm,acces_pied_min,part_plus_1h_pct,population_2020,densite_hab_km2,enclavement,lisa_p05,lisa_benjamini_hochberg,ndvi_2023,residu_regression
+Alto Molocue,Zambézia,1428,113,77,455376,71.8,fort,,,0.64,0.2
+Ancuabe,Cabo Delgado,1102,120,70,142456,28.9,fort,,,0.69,0.21
+Angoche,Nampula,1134,87,60,361566,119.8,fort,,,0.57,0.25
+Angonia,Tete,988,108,65,385660,118.3,fort,,,0.61,0.56
+Balama,Cabo Delgado,1046,79,61,169489,30.8,fort,,,0.68,-0.16
+Barue,Manica,1126,71,47,291054,50.4,modéré,,,0.73,-0.18
+Bilene,Gaza,818,44,28,126944,76.3,modéré,LL,,0.6,-0.35
+Boane,Maputo,608,28,6,124145,154.2,faible,LL,LL,0.57,-0.49
+Buzi,Sofala,1123,87,63,177663,24.6,fort,,,0.67,-0.17
+Cahora Bassa,Tete,692,80,38,153266,17.3,modéré,LH,,0.61,-0.09
+Caia,Sofala,845,56,31,171712,47.9,modéré,,,0.67,-0.26
+Changara,Tete,703,84,57,137347,22.3,fort,,,0.68,0.02
+Chemba,Sofala,706,110,72,91295,22.9,fort,,,0.68,0.3
+Cheringoma,Sofala,1170,110,55,65121,9.2,fort,,,0.75,-0.24
+Chibabava,Sofala,944,158,85,170711,24.4,fort,,,0.73,0.53
+Chibuto,Gaza,692,66,43,245801,43.9,modéré,,,0.57,-0.03
+Chicualacuala,Gaza,518,162,58,27511,2.4,fort,,,0.57,0.18
+Chifunde,Tete,944,124,74,261752,27.8,fort,HH,HH,0.68,0.32
+Chigubo,Gaza,628,172,72,31233,3.1,fort,HH,,0.56,0.24
+Chimbonila,Niassa,1196,96,67,164088,30.3,fort,,,0.62,-0.06
+Chinde,Zambézia,1112,111,56,84065,27.0,fort,,,0.67,0.1
+Chiure,Cabo Delgado,1095,113,65,276593,51.5,fort,,,0.63,0.31
+Chiuta,Tete,910,186,83,133926,18.8,fort,HH,,0.73,0.65
+Chokwe,Gaza,668,45,29,199116,81.5,modéré,,,0.56,-0.23
+Chongoene,Gaza,810,40,18,212908,147.2,faible,LL,,0.6,-0.28
+Cidade da Beira,Sofala,1427,18,2,480165,761.5,faible,,,0.41,-0.97
+Cidade da Matola,Maputo,639,18,0,1332799,3624.9,faible,LL,LL,0.39,-0.1
+Cidade de Chimoio,Manica,1176,22,1,366941,2103.7,faible,,,0.53,-0.34
+Cidade de Inhambane,Inhambane,858,33,17,85368,437.9,faible,,,0.43,-0.18
+Cidade de Lichinga,Niassa,1110,17,2,276360,1077.7,faible,,,0.52,-0.75
+Cidade de Maputo,Maputo,714,12,0,1250095,3602.2,faible,LL,LL,0.42,-0.57
+Cidade de Nampula,Nampula,1109,29,10,847270,2566.9,faible,,,0.41,0.02
+Cidade de Pemba,Cabo Delgado,798,15,0,260424,2595.6,faible,,,0.33,-0.48
+Cidade de Quelimane,Zambézia,1312,13,0,269349,2213.8,faible,,,0.4,-0.97
+Cidade de Tete,Tete,651,21,5,274355,955.0,faible,,,0.44,-0.29
+Cidade de Xai-Xai,Gaza,854,18,1,144306,1066.8,faible,LL,,0.54,-0.57
+Cuamba,Niassa,1060,71,46,308428,57.7,modéré,,,0.67,-0.09
+Derre,Zambézia,1327,159,86,96776,20.4,fort,,,0.73,0.25
+Doa,Tete,839,176,84,257390,70.8,fort,,,0.67,1.0
+Dondo,Sofala,1337,39,21,182474,79.1,modéré,,,0.55,-0.78
+Erati,Nampula,1107,121,77,336428,59.0,fort,,,0.6,0.41
+Funhalouro,Inhambane,712,168,65,50568,3.7,fort,,,0.64,0.22
+Gile,Zambézia,1340,158,79,260024,29.0,fort,,,0.67,0.34
+Gondola,Manica,1101,82,55,263140,98.1,fort,,,0.72,0.16
+Gorongosa,Sofala,1063,88,56,201283,29.7,fort,LH,,0.72,-0.08
+Govuro,Inhambane,903,97,57,44101,11.1,fort,,,0.67,-0.15
+Guija,Gaza,650,75,38,109516,26.1,modéré,,,0.59,-0.01
+Guro,Manica,749,130,59,117621,17.0,fort,,,0.74,0.36
+Gurue,Zambézia,1403,130,69,519887,92.1,fort,,,0.65,0.42
+Homoine,Inhambane,800,53,39,132223,69.0,modéré,,,0.56,-0.19
+Ibo,Cabo Delgado,1032,31,16,13790,186.7,faible,,,,-0.59
+Ile,Zambézia,1479,110,76,285733,97.4,fort,,,0.62,0.22
+Ilha Licom,Niassa,1127,47,6,20,0.7,faible,,,,-1.78
+Ilha de Moçambique,Nampula,796,35,17,69684,384.5,faible,,,0.45,-0.13
+Inharrime,Inhambane,849,79,59,134820,49.1,fort,,,0.61,0.09
+Inhassoro,Inhambane,873,91,48,58775,12.4,modéré,,,0.69,-0.16
+Inhassunge,Zambézia,1253,48,26,96776,128.3,modéré,,,0.51,-0.39
+Jangamo,Inhambane,882,84,60,113600,87.9,fort,LL,,0.52,0.29
+Lago,Niassa,1187,73,48,138303,21.1,modéré,,,0.7,-0.43
+Lago Niassa,Niassa,1307,101,54,8644,1.2,fort,,,-0.08,-0.96
+Lalaua,Nampula,1092,197,90,106418,23.5,fort,,,0.69,0.65
+Larde,Nampula,1150,120,77,109900,59.6,fort,,,0.61,0.37
+Limpopo,Gaza,851,52,31,180488,110.3,modéré,LL,LL,0.64,-0.11
+Liúpo,Nampula,989,115,79,187017,88.2,fort,,,0.71,0.54
+Luabo,Zambézia,1068,156,85,32418,29.0,fort,,,0.68,0.49
+Lugela,Zambézia,1601,144,76,187360,30.6,fort,,,0.73,0.1
+Mabalane,Gaza,596,118,55,43932,4.9,fort,,,0.58,0.01
+Mabote,Inhambane,724,185,71,49819,3.2,fort,,,0.63,0.27
+Macanga,Tete,1107,154,82,354513,49.3,fort,HH,,0.7,0.6
+Macate,Manica,1148,110,80,100445,56.4,fort,,,0.72,0.28
+Machanga,Sofala,891,102,52,61717,10.8,fort,HH,,0.56,-0.1
+Machaze,Manica,802,142,80,155128,11.7,fort,HH,,0.7,0.31
+Macomia,Cabo Delgado,1076,253,88,95009,22.7,fort,,,0.75,0.9
+Macossa,Manica,901,162,83,66429,7.0,fort,,,0.75,0.23
+Maganja da Costa,Zambézia,1250,84,64,213572,74.3,fort,,,0.64,0.02
+Magoe,Tete,701,118,64,154741,18.1,fort,HH,,0.49,0.31
+Magude,Maputo,659,90,42,75335,10.8,modéré,LL,,0.63,-0.08
+Majune,Niassa,1184,74,36,50199,4.4,modéré,,,0.69,-0.84
+Malema,Nampula,1115,111,67,232010,38.3,fort,,,0.7,0.2
+Mandimba,Niassa,1089,93,62,245167,52.4,fort,,,0.62,0.12
+Mandlakaze,Gaza,778,59,48,141317,47.3,modéré,,,0.54,-0.17
+Manhiça,Maputo,765,36,16,207514,87.7,faible,LL,,0.59,-0.49
+Manica,Manica,1154,58,40,238960,94.3,modéré,,,0.67,-0.22
+Mapai,Gaza,513,142,52,27811,2.4,fort,HH,,0.53,0.05
+Maquival,Zambézia,1240,70,56,112468,182.2,fort,LL,,0.49,0.09
+Marara,Tete,691,140,85,86459,31.8,fort,,,0.61,0.64
+Maravia,Tete,911,193,82,154107,9.2,fort,HH,,0.62,0.48
+Maringue,Sofala,855,132,79,111916,18.2,fort,,,0.72,0.32
+Marracuene,Maputo,748,32,5,257465,369.3,faible,LL,LL,0.53,-0.18
+Marromeu,Sofala,1158,86,61,223455,38.8,fort,,,0.71,-0.08
+Marrupa,Niassa,1041,108,63,80519,4.6,fort,,,0.7,-0.37
+Massangena,Gaza,590,127,59,19919,2.6,fort,HH,HH,0.64,-0.08
+Massinga,Inhambane,871,81,56,193672,26.1,fort,,,0.69,-0.07
+Massingir,Gaza,581,63,40,39921,7.0,modéré,,,0.56,-0.51
+Matutuine,Maputo,690,62,42,43323,8.1,modéré,LL,LL,0.69,-0.56
+Maua,Niassa,1163,155,77,69043,8.6,fort,,,0.67,0.09
+Mavago,Niassa,1100,77,59,38845,4.2,fort,,,0.71,-0.76
+Maxixe,Inhambane,892,25,0,132533,495.0,faible,,,0.53,-0.43
+Mecanhelas,Niassa,1092,79,60,443103,88.4,fort,,,0.66,0.1
+Meconta,Nampula,1150,84,53,214384,58.3,fort,,,0.66,0.01
+Mecuburi,Nampula,1171,103,67,226881,31.6,fort,,,0.62,0.04
+Mecufi,Cabo Delgado,896,82,48,58919,47.7,modéré,,,0.7,0.09
+Mecula,Niassa,941,68,27,18855,1.1,modéré,,,0.71,-1.18
+Meluco,Cabo Delgado,1071,98,50,25859,4.5,fort,HH,,0.75,-0.49
+Memba,Nampula,936,129,79,355263,79.8,fort,,,0.66,0.66
+Metarica,Niassa,1140,90,56,48269,9.9,fort,,,0.68,-0.4
+Metuge,Cabo Delgado,954,56,36,107771,67.8,modéré,,,0.73,-0.24
+Milange,Zambézia,1397,115,72,769901,139.9,fort,HH,,0.64,0.42
+Moamba,Maputo,633,65,39,86155,18.8,modéré,LL,LL,0.63,-0.23
+Moatize,Tete,869,106,67,569070,67.5,fort,,,0.7,0.46
+Mocimboa da Praia,Cabo Delgado,1026,84,44,117064,33.7,modéré,,,0.7,-0.06
+Mocuba,Zambézia,1358,95,62,471797,53.8,fort,,,0.71,-0.02
+Mocubela,Zambézia,1337,118,76,145229,30.5,fort,,,0.67,0.06
+Mogincual,Nampula,785,94,55,54582,23.9,fort,,,0.7,0.11
+Mogovolas,Nampula,1189,115,74,454527,96.5,fort,,,0.59,0.44
+Molumbo,Zambézia,1315,177,89,105607,24.4,fort,,,0.6,0.42
+Moma,Nampula,1148,115,71,331533,84.8,fort,,,0.57,0.43
+Monapo,Nampula,1072,85,61,459597,130.8,fort,,,0.62,0.3
+Montepuez,Cabo Delgado,991,119,56,274923,15.4,fort,,,0.72,0.09
+Mopeia,Zambézia,1177,161,73,218714,28.6,fort,,,0.72,0.45
+Morrumbala,Zambézia,1120,111,66,507883,63.2,fort,,,0.7,0.34
+Morrumbene,Inhambane,871,65,49,144657,56.1,modéré,,,0.66,-0.07
+Mossuril,Nampula,787,88,65,150080,44.4,fort,LL,,0.62,0.21
+Mossurize,Manica,919,132,80,364233,72.5,fort,HH,,0.74,0.67
+Muanza,Sofala,1294,194,75,51785,6.9,fort,,,0.66,0.17
+Muecate,Nampula,1217,90,63,147901,36.0,fort,,,0.64,-0.09
+Mueda,Cabo Delgado,1062,104,52,150830,13.4,fort,,,0.74,-0.13
+Muembe,Niassa,1302,102,63,50833,8.8,fort,,,0.7,-0.41
+Muidumbe,Cabo Delgado,1113,93,66,93790,44.8,fort,LH,,0.76,0.07
+Mulevala,Zambézia,1370,122,79,124845,46.2,fort,,,0.66,0.19
+Murrupula,Nampula,1291,102,67,220327,71.2,fort,,,0.6,0.18
+Mutarara,Tete,832,90,63,203246,74.4,fort,,,0.65,0.35
+Nacala,Nampula,823,25,4,294657,923.6,faible,,,0.4,-0.23
+Nacala-A-Velha,Nampula,935,67,54,107608,95.0,fort,,,0.61,0.05
+Nacaroa,Nampula,1118,112,76,150987,55.6,fort,,,0.64,0.31
+Namaacha,Maputo,671,46,29,60753,28.2,modéré,LL,,0.7,-0.49
+Namacurra,Zambézia,1216,56,43,230340,114.0,modéré,,,0.63,-0.25
+Namarroi,Zambézia,1534,115,73,186853,61.0,fort,HH,,0.63,0.1
+Namuno,Cabo Delgado,1095,121,76,254899,42.6,fort,,,0.62,0.32
+Nangade,Cabo Delgado,1147,97,63,90211,30.4,fort,,,0.72,-0.02
+Ngauma,Niassa,1166,93,67,152522,50.8,fort,,,0.63,0.07
+Nhamatanda,Sofala,1030,65,46,366397,91.2,modéré,,,0.66,-0.05
+Nicoadala,Zambézia,1259,71,41,182946,66.2,modéré,,,0.66,-0.18
+Nipepe,Niassa,1041,88,42,37523,7.5,modéré,,,0.68,-0.44
+Palma,Cabo Delgado,1114,74,41,58104,16.5,modéré,,,0.65,-0.44
+Panda,Inhambane,741,119,68,51177,7.5,fort,,,0.56,0.05
+Pebane,Zambézia,1285,134,71,281665,27.9,fort,,,0.65,0.19
+Quissanga,Cabo Delgado,1019,106,49,41785,19.7,modéré,,,0.76,0.03
+Rapale,Nampula,1194,70,55,381817,104.3,fort,,,0.58,-0.03
+Ribaue,Nampula,1227,110,62,308224,49.3,fort,,,0.62,0.19
+Sanga,Niassa,1129,82,49,82558,6.6,modéré,,,0.69,-0.6
+Sussundenga,Manica,1149,145,73,202811,28.5,fort,,,0.74,0.36
+Tambara,Manica,780,106,63,59388,13.9,fort,HH,,0.73,0.08
+Tsangano,Tete,1124,123,78,315737,86.2,fort,HH,,0.67,0.52
+Vanduzi,Manica,1058,131,67,163299,51.7,fort,,,0.68,0.48
+Vilankulo,Inhambane,839,88,48,174720,29.9,modéré,,,0.64,0.07
+Zavala,Inhambane,878,75,61,160033,79.6,fort,,,0.52,0.15
+Zumbu,Tete,841,200,86,119485,10.0,fort,HH,,0.67,0.58

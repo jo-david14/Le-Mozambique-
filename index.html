@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pluie et accès aux soins au Mozambique</title>
+<meta name="description" content="Où pleut-il au Mozambique, et combien de temps faut-il marcher pour se faire soigner ? Cartes et résultats par district.">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123f8f'/%3E%3Cpath d='M16 5c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 2-7 7-13z' fill='white'/%3E%3C/svg%3E">
+<script>
+  (function () {
+    var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="barre">
+  <button id="menu" type="button" aria-expanded="false" aria-controls="lateral">Sommaire</button>
+  <span>Pluie et soins au Mozambique</span>
+</header>
+
+<div class="voile" id="voile"></div>
+<aside class="lateral" id="lateral">
+  <a class="marque" href="#accueil">Pluie et accès aux soins au Mozambique</a>
+  <nav aria-label="Table des matières">
+    <ol>
+      <li><a href="#accueil">Les deux cartes</a></li>
+      <li><a href="#pays">Le Mozambique</a>
+        <ol>
+          <li><a href="#situation">Où se trouve le pays</a></li>
+          <li><a href="#climat">Climat et relief</a></li>
+          <li><a href="#economie">Économie et politique</a></li>
+        </ol></li>
+      <li><a href="#pluie">La pluie</a></li>
+      <li><a href="#vegetation">La végétation</a></li>
+      <li><a href="#soins">L’accès aux soins</a>
+        <ol>
+          <li><a href="#soins-temps">Le temps de marche</a></li>
+          <li><a href="#soins-ou">Les zones enclavées</a></li>
+          <li><a href="#soins-grappes">Les districts qui se ressemblent</a></li>
+        </ol></li>
+      <li><a href="#ensemble">Les deux ensemble</a>
+        <ol>
+          <li><a href="#voisins">Les voisins se ressemblent-ils ?</a></li>
+          <li><a href="#regression">La régression</a></li>
+          <li><a href="#residus">Les résidus</a></li>
+        </ol></li>
+      <li><a href="#retenir">À retenir</a></li>
+      <li><a href="#donnees">Données et sources</a></li>
+    </ol>
+  </nav>
+  <div class="reglages">
+    <a id="langue" href="en/" lang="en" hreflang="en">English</a>
+    <button id="theme" type="button">Mode sombre</button>
+  </div>
+</aside>
+
+<main id="contenu">
+<noscript><p class="alerte">Les cartes et les graphiques ont besoin de JavaScript. Le texte reste lisible sans lui.</p></noscript>
+
+<section id="accueil" class="ouverture">
+  <h1>La pluie change peu à peu. L’accès aux soins change d’un endroit à l’autre.</h1>
+  <p class="chapeau">On regarde ici deux choses au Mozambique : combien il pleut, et combien de temps il faut marcher pour se faire soigner. Choisissez un district, il s’allume sur les deux cartes.</p>
+  <div class="choix">
+    <label for="district">District</label>
+    <select id="district"></select>
+    <p id="lecture" aria-live="polite"></p>
+  </div>
+  <div class="jumelles">
+    <figure>
+      <figcaption><strong>Pluie moyenne par an</strong></figcaption>
+      <div class="carte" data-carte="pluie"></div>
+      <div class="echelle pluie"><i></i><span>400</span><span>1 700 mm et plus</span></div>
+    </figure>
+    <figure>
+      <figcaption><strong>Temps de marche jusqu’aux soins</strong></figcaption>
+      <div class="carte" data-carte="acces"></div>
+      <div class="echelle acces"><i></i><span>0</span><span>300 min et plus</span></div>
+    </figure>
+  </div>
+  <p class="source">Sources : CHIRPS v2.0, moyenne 1991-2020 ; Malaria Atlas Project, 2020 ; limites geoBoundaries. Les creux de pluie très marqués sur la côte, près d’Angoche, sont sans doute une erreur de la source.</p>
+</section>
+
+<section id="pays">
+  <h2>Le Mozambique</h2>
+
+  <h3 id="situation">Un pays tout en longueur, face à l’océan Indien</h3>
+  <p>Le Mozambique se trouve au sud-est de l’Afrique, en face de Madagascar. Il a environ 2 500 km de côtes et six voisins : la Tanzanie au nord ; le Malawi, la Zambie et le Zimbabwe à l’ouest ; l’Afrique du Sud et l’Eswatini au sud-ouest.</p>
+  <p>Il compte dix provinces, plus la ville de Maputo, la capitale, qui a le même statut. Les provinces sont découpées en districts, et c’est à cette échelle qu’on travaille ici. Dans nos données, la ville de Maputo est comptée avec la province de Maputo.</p>
+  <div class="duo">
+    <figure>
+      <figcaption><strong>Le Mozambique et ses voisins</strong></figcaption>
+      <div id="g-afrique"></div>
+    </figure>
+    <figure>
+      <figcaption><strong>Les dix provinces</strong></figcaption>
+      <div id="g-provinces"></div>
+    </figure>
+  </div>
+  <p class="source">Sources : Natural Earth ; geoBoundaries.</p>
+
+  <h3 id="climat">Deux saisons, des plaines à l’est et des hauteurs à l’ouest</h3>
+  <p>Le climat est surtout tropical. Il y a une saison des pluies, d’octobre à mars environ, et une saison sèche le reste de l’année.</p>
+  <p>Le long de la côte, ce sont surtout des plaines basses. On monte ensuite vers l’ouest, jusqu’au mont Binga (2 436 m), le point le plus haut du pays, à la frontière du Zimbabwe. Le fleuve Zambèze traverse le centre et passe par le grand lac de barrage de Cahora Bassa. Le pays est aussi exposé aux cyclones, comme Idai en 2019.</p>
+
+  <h3 id="economie">Une économie agricole, un pays encore fragile</h3>
+  <p>L’agriculture occupe plus de 70 % de la population. La pauvreté a beaucoup augmenté : elle touchait 48,4 % des habitants en 2014-2015, et 62,9 % en 2022. L’économie a légèrement reculé en 2025, puis elle est repartie doucement en 2026. Le pays compte aussi sur le gaz : un très grand projet a redémarré dans le nord en janvier 2026, après presque cinq ans d’arrêt.</p>
+  <p>Côté politique, le pays est indépendant du Portugal depuis 1975, et le même parti, le Frelimo, gouverne depuis. Une longue guerre civile a duré de 1977 à 1992. Daniel Chapo est président depuis janvier 2025. Il a été élu avec 65 % des voix selon les résultats officiels, mais l’opposition les a contestés et de grandes manifestations ont suivi. Dans le nord, la province de Cabo Delgado connaît une insurrection armée depuis 2017.</p>
+  <p class="source">Sources : Banque mondiale ; TotalEnergies ; résultats officiels de l’élection de 2024. Situation à la fin de décembre 2026.</p>
+</section>
+
+<section id="pluie">
+  <h2>La pluie</h2>
+
+  <h3 id="pluie-ou">Le sud est nettement plus sec</h3>
+  <p>On a découpé le pays en six bandes, du sud au nord. Dans les deux bandes du sud, il tombe un peu plus de 700 mm par an. Dès la troisième, on saute à près de 1 100 mm, et ça ne bouge presque plus jusqu’au nord.</p>
+  <p>D’ouest en est, la pluie monte d’abord, d’environ 680 à 1 240 mm, puis elle redescend un peu vers la côte.</p>
+  <figure>
+    <figcaption><strong>Driftmap de la pluie</strong><span>Pluie des districts en mm par an, par bande. À droite, du sud au nord ; en bas, d’ouest en est</span></figcaption>
+    <div id="g-drift"></div>
+    <p class="source">Source : CHIRPS v2.0, moyenne 1991-2020.</p>
+  </figure>
+  <p>Au final, la pluie change surtout du sud-ouest vers le nord-est.</p>
+</section>
+
+<section id="vegetation">
+  <h2>La végétation</h2>
+  <h3>Le NDVI mesure le vert depuis l’espace</h3>
+  <p>Le NDVI est un indice calculé sur des images satellites. Plus il est haut, plus la végétation est dense. On a pris les images Sentinel-2 de janvier à mars 2023, en enlevant les nuages.</p>
+  <figure>
+    <figcaption><strong>NDVI médian, janvier à mars 2023</strong><span>Survolez ou touchez un district pour voir sa moyenne</span></figcaption>
+    <div id="g-ndvi"></div>
+    <div class="echelle ndvi"><i></i><span>0 et moins</span><span>0,8 et plus</span></div>
+    <p class="source">Sources : Copernicus Sentinel-2 et Cloud Score+ (Google Earth Engine) ; limites geoBoundaries. Le NDVI du lac Niassa est négatif : c’est de l’eau, on ne l’interprète pas.</p>
+  </figure>
+  <p>Pour chaque pixel, on garde la médiane des trois mois plutôt que la moyenne. Elle résiste mieux aux valeurs faussées par un nuage ou une ombre mal enlevés.</p>
+  <p>Si on est plus sévère sur les nuages (seuil de 0,80 au lieu de 0,60), le NDVI monte partout, de 0,02 en moyenne. Mais des trous apparaissent là où il y a beaucoup de nuages.</p>
+</section>
+
+<section id="soins">
+  <h2>L’accès aux soins</h2>
+
+  <h3 id="soins-temps">Un habitant marche en moyenne 86 minutes</h3>
+  <p>C’est le temps moyen pour rejoindre à pied la structure de santé la plus proche.</p>
+  <p>Si on fait la moyenne des districts, on trouve plutôt 96 minutes. On préfère 86, car ce chiffre tient compte du nombre d’habitants : il décrit les gens, et pas les districts.</p>
+  <figure>
+    <figcaption><strong>Combien de districts pour chaque temps de marche</strong><span>158 districts, par tranche de 20 minutes</span></figcaption>
+    <div id="g-histo"></div>
+    <p class="source">Sources : Malaria Atlas Project ; WorldPop 2020.</p>
+  </figure>
+  <p>La moitié des districts sont sous 93 minutes. Trois districts sortent du lot, avec un temps très long : Macomia (253 min), Zumbu (200 min) et Lalaua (197 min).</p>
+
+  <h3 id="soins-ou">Dans 103 districts sur 158, au moins la moitié des gens sont loin des soins</h3>
+  <p>On dit ici qu’un district est très enclavé quand au moins la moitié de ses habitants vivent à plus d’une heure de marche. C’est le cas de deux districts sur trois.</p>
+  <figure>
+    <figcaption><strong>Niveau d’enclavement</strong><span>Part des habitants à plus d’une heure de marche</span></figcaption>
+    <div id="g-enclavement"></div>
+  </figure>
+  <p class="source">Sources : Malaria Atlas Project ; WorldPop 2020 ; limites geoBoundaries.</p>
+
+  <h3 id="soins-grappes">Les districts mal desservis sont souvent voisins</h3>
+  <p>On compare chaque district à ses voisins. Dans 17 districts, le trajet est long et il l’est aussi autour. Ils sont surtout dans la province de Tete. À l’inverse, les zones où l’accès est facile sont surtout au sud, autour de Maputo et de Gaza.</p>
+  <figure>
+    <figcaption><strong>Les groupes de districts qui se ressemblent</strong><span>Moran local (LISA) du temps de marche, seuil de 5 %</span></figcaption>
+    <div class="bascule" role="group" aria-label="Version de la carte">
+      <button type="button" data-lisa="l" aria-pressed="true">Tous les résultats</button>
+      <button type="button" data-lisa="b" aria-pressed="false">Les plus sûrs</button>
+    </div>
+    <div id="g-lisa"></div>
+    <p class="source">Sources : Malaria Atlas Project ; WorldPop 2020 ; limites geoBoundaries. « Les plus sûrs » : après correction de Benjamini-Hochberg.</p>
+  </figure>
+  <p>Attention : quand on fait 158 tests, quelques-uns sont positifs juste par hasard. Avec un calcul plus prudent, il ne reste que 9 districts sur 36. La plupart sont des zones où l’accès est facile.</p>
+</section>
+
+<section id="ensemble">
+  <h2>Les deux ensemble</h2>
+  <h3 id="voisins">La pluie se ressemble d’un district à l’autre, le temps de marche beaucoup moins</h3>
+  <p>L’indice de Moran dit si les districts voisins se ressemblent. Proche de 0, c’est le hasard. Proche de 1, les voisins sont presque pareils. La pluie arrive en tête, car elle vient de la nature et change en douceur. Le temps de marche dépend de l’endroit où l’on a construit les centres de santé. Il reste quand même au-dessus du hasard.</p>
+  <figure>
+    <figcaption><strong>À quel point les voisins se ressemblent</strong><span>Indice de Moran, de 0 (hasard) à 1</span></figcaption>
+    <div id="g-moran"></div>
+    <p class="source">Sources : CHIRPS v2.0 ; Malaria Atlas Project ; WorldPop 2020.</p>
+  </figure>
+
+  <h3 id="regression">Là où il y a du monde, on marche moins</h3>
+  <p>On explique le temps de marche des districts par deux choses, la densité de population et la pluie. À elles deux, elles expliquent 53 % des différences.</p>
+  <p>Quand la densité double, le temps de marche baisse d’environ 17 %, à pluie égale. Et à densité égale, 100 mm de pluie en plus vont avec un temps de marche plus long d’environ 6 %. C’est un lien, pas une preuve que la pluie en est la cause.</p>
+
+  <h3 id="residus">Ce que la régression n’explique pas</h3>
+  <p>Le résidu, c’est l’écart entre le vrai temps de marche et celui que la régression prévoit. S’il ne restait que du hasard, les couleurs seraient mélangées sur la carte.</p>
+  <figure>
+    <figcaption><strong>Résidus de la régression</strong><span>En logarithme, six classes de même effectif</span></figcaption>
+    <div id="g-residus"></div>
+    <p class="source">Sources : Malaria Atlas Project ; WorldPop 2020 ; CHIRPS v2.0 ; limites geoBoundaries.</p>
+  </figure>
+  <p>Or elles se regroupent : l’indice de Moran des résidus vaut 0,43. Les erreurs ne sont donc pas indépendantes dans l’espace, et les hypothèses de la régression ne sont pas totalement respectées.</p>
+  <p>Pour faire mieux, il faudrait ajouter d’autres variables, surtout le relief, les routes et la répartition des centres de santé.</p>
+</section>
+
+<section id="retenir">
+  <h2>À retenir</h2>
+  <ul class="points">
+    <li>Le sud est plus sec que le nord. La pluie saute d’environ 720 à 1 090 mm entre la deuxième et la troisième bande.</li>
+    <li>Un habitant marche en moyenne 86 minutes pour rejoindre la structure de santé la plus proche.</li>
+    <li>L’enclavement est fort dans 103 districts sur 158.</li>
+    <li>Les districts où le trajet est long sont souvent voisins, surtout dans la province de Tete.</li>
+    <li>La densité et la pluie expliquent 53 % des différences de temps de marche. Le reste se regroupe encore dans l’espace.</li>
+    <li>La pluie change peu d’un district à son voisin. Le temps de marche peut changer beaucoup.</li>
+  </ul>
+</section>
+
+<section id="donnees">
+  <h2>Données et sources</h2>
+  <p>Voici les chiffres des 158 districts. Vous pouvez chercher un nom, ou cliquer sur un titre de colonne pour trier.</p>
+  <div class="outils">
+    <label for="cherche">Chercher un district ou une province</label>
+    <input id="cherche" type="search" autocomplete="off">
+    <a href="donnees/districts.csv" download>Télécharger la table (CSV)</a>
+  </div>
+  <div class="tableau" tabindex="0" role="region" aria-label="Table des districts"><table id="table"></table></div>
+
+  <h3>Ce qu’il faut garder en tête</h3>
+  <ul>
+    <li>Les temps de marche et le paludisme viennent de modèles. Ce sont des estimations, pas des mesures sur le terrain.</li>
+    <li>Les limites des districts viennent de geoBoundaries (2019) et diffèrent un peu du découpage officiel actuel. Une île sans habitant a été retirée.</li>
+    <li>Le découpage compte : le lien entre densité et temps de marche est plus fort par district (−0,69) que par province (−0,49).</li>
+  </ul>
+
+  <h3>D’où viennent les données</h3>
+  <ul class="sources">
+    <li><a href="https://www.chc.ucsb.edu/data/chirps">CHIRPS v2.0</a> : la pluie, de 1991 à 2023. Funk et al. (2015), <cite>Scientific Data</cite>.</li>
+    <li><a href="https://data.malariaatlas.org">Malaria Atlas Project</a> : le temps d’accès aux soins et le paludisme (CC BY 4.0). Weiss et al. (2020), <cite>Nature Medicine</cite>.</li>
+    <li><a href="https://dataspace.copernicus.eu">Copernicus Sentinel-2</a> : les images satellites de janvier à mars 2023, lues avec Google Earth Engine. Les nuages sont repérés avec Cloud Score+.</li>
+    <li><a href="https://hub.worldpop.org">WorldPop</a> : la population en 2020 (CC BY 4.0).</li>
+    <li><a href="https://www.geoboundaries.org">geoBoundaries</a> : les limites des provinces (données OpenStreetMap, ODbL 1.0) et des districts (INE et OCHA, CC BY 3.0 IGO). Runfola et al. (2020), <cite>PLoS ONE</cite>.</li>
+    <li><a href="https://www.naturalearthdata.com">Natural Earth</a> : les pays d’Afrique (domaine public).</li>
+    <li>Présentation du pays : <a href="https://www.worldbank.org/en/country/mozambique/overview">Banque mondiale</a>, <a href="https://totalenergies.com/newsroom/mozambique-lng-announces-the-full-restart-of-all-its-activities-onshore-and-offshore-in-mozambique/?lang=eng">TotalEnergies</a>, Wikipédia (<a href="https://en.wikipedia.org/wiki/Geography_of_Mozambique">géographie</a>, <a href="https://en.wikipedia.org/wiki/2024_Mozambican_general_election">élection de 2024</a>).</li>
+  </ul>
+  <p class="source">Travail réalisé pour le cours de statistique exploratoire spatiale, ENSAE Pierre Ndiaye, ISEP3.</p>
+</section>
+</main>
+<div id="bulle" role="status" hidden></div>
+<script src="donnees/donnees.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
