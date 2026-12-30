@@ -1,37 +1,74 @@
 # Pluie et accès aux soins au Mozambique
 
-Site web statique, en français et en anglais. Il n'a besoin d'aucun serveur ni d'aucune installation.
+Où pleut-il au Mozambique ? Et combien de temps faut-il marcher pour se faire soigner ? Ce site répond avec des cartes et des graphiques, district par district.
 
-## Le voir sur son ordinateur
+**[Voir le site](https://jo-david14.github.io/Le-Mozambique-/)** | **[English version](https://jo-david14.github.io/Le-Mozambique-/en/)**
 
-Double-cliquez sur `index.html`.
+[![Page d'accueil du site : la carte de la pluie et celle du temps de marche jusqu'aux soins](images/apercu.webp)](https://jo-david14.github.io/Le-Mozambique-/)
 
-## Le publier sur GitHub Pages
+## Ce qu'on a trouvé
 
-1. Créez un dépôt sur GitHub et déposez-y tout le contenu de ce dossier (pas le dossier lui-même).
-2. Dans le dépôt, ouvrez **Settings**, puis **Pages**.
-3. Dans **Source**, choisissez **Deploy from a branch**, puis la branche `main` et le dossier `/ (root)`.
-4. Cliquez sur **Save**. L'adresse du site s'affiche au bout d'une minute ou deux.
+- **Le sud est plus sec que le nord.** Quand on découpe le pays en six bandes, la pluie saute d'environ 720 à 1 090 mm par an entre la deuxième et la troisième.
+- **Un habitant marche en moyenne 86 minutes** pour rejoindre la structure de santé la plus proche.
+- **L'enclavement est fort dans 103 districts sur 158.** Au moins la moitié des habitants y vivent à plus d'une heure de marche des soins.
+- **Les districts où le trajet est long sont souvent voisins**, surtout dans la province de Tete. L'accès est plus facile au sud, autour de Maputo et de Gaza.
+- **Là où il y a du monde, on marche moins.** Quand la densité double, le temps de marche baisse d'environ 17 %, à pluie égale.
 
-Gardez le fichier `.nojekyll` : il demande à GitHub de publier les fichiers tels quels.
+## Ce qu'on peut faire sur le site
 
-## Ce que contient le dossier
+- choisir un district et le voir sur les deux cartes ;
+- passer sur une carte ou un graphique pour lire les valeurs ;
+- chercher et trier les 158 districts dans un tableau, ou [télécharger la table](donnees/districts.csv) ;
+- passer du français à l'anglais, et du mode clair au mode sombre.
+
+## Comment on a travaillé
+
+| Question | Méthode | Outil |
+|---|---|---|
+| Combien de temps marche-t-on ? | Moyenne qui tient compte de la population, histogramme | R |
+| Dans quel sens change la pluie ? | Driftmap et angleplot | R |
+| Où la végétation est-elle dense ? | NDVI médian, de janvier à mars 2023 | Google Earth Engine, Python |
+| Les districts voisins se ressemblent-ils ? | Indice de Moran | R |
+| Où sont les groupes de districts semblables ? | Moran local (LISA), avec correction de Benjamini-Hochberg | Python |
+| Qu'est-ce qui va avec un long trajet ? | Régression sur la densité et la pluie, puis étude des résidus | Python |
+
+### Ce qu'il faut garder en tête
+
+- Les temps de marche viennent d'un modèle. Ce sont des estimations, pas des mesures sur le terrain.
+- La régression montre des liens, pas des causes. La densité et la pluie expliquent 53 % des différences de temps de marche.
+- Ses erreurs se regroupent encore dans l'espace (indice de Moran de 0,43). Il faudrait ajouter le relief, les routes et la répartition des centres de santé.
+- Le découpage compte : le lien entre densité et temps de marche est plus fort par district (−0,69) que par province (−0,49).
+
+## Les données
+
+| Donnée | Source |
+|---|---|
+| Pluie, moyenne 1991-2020 | [CHIRPS v2.0](https://www.chc.ucsb.edu/data/chirps) |
+| Temps d'accès aux soins et paludisme | [Malaria Atlas Project](https://data.malariaatlas.org) |
+| Population en 2020 | [WorldPop](https://hub.worldpop.org) |
+| Images satellites pour le NDVI | [Copernicus Sentinel-2](https://dataspace.copernicus.eu) |
+| Limites des provinces et des districts | [geoBoundaries](https://www.geoboundaries.org) |
+| Pays d'Afrique | [Natural Earth](https://www.naturalearthdata.com) |
+
+Les références complètes et les licences des données sont [en bas du site](https://jo-david14.github.io/Le-Mozambique-/#donnees).
+
+## Regarder le code
+
+Le site est fait en HTML, CSS et JavaScript, sans bibliothèque extérieure. Pour l'ouvrir chez vous, téléchargez le dépôt et double-cliquez sur `index.html`. Il n'y a rien à installer.
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | La page en français |
-| `en/index.html` | La page en anglais |
-| `style.css` | Les couleurs et la mise en page |
-| `site.js` | Les cartes, les graphiques et les boutons |
-| `donnees/` | Les chiffres et les contours des cartes |
-| `images/` | Les cartes de pluie et de marche, en clair et en sombre, et celle du NDVI |
-| `polices/` | La police Source Sans 3 |
-| `preparation/` | Le code Python qui a produit les données et les images |
+| [`index.html`](index.html) et [`en/index.html`](en/index.html) | Les pages en français et en anglais |
+| [`site.js`](site.js) | Les cartes, les graphiques et les boutons |
+| [`style.css`](style.css) | Les couleurs et la mise en page |
+| [`donnees/`](donnees) | Les chiffres et les contours des cartes |
+| [`images/`](images) | Les cartes de la pluie, du temps de marche et du NDVI |
+| [`preparation/`](preparation) | Le code Python qui a préparé les données et les images |
 
-Pour changer un texte, modifiez-le dans `index.html`, puis dans `en/index.html`.
-Le code de `preparation/` a besoin du dossier `TP_Mozambique`, placé à côté de celui-ci. Le site, lui, n'en a pas besoin.
+Le code de `preparation/` lit les données de départ, qui ne sont pas dans ce dépôt. Le site n'en a pas besoin pour marcher.
 
-## Sources
+## À propos
 
-CHIRPS v2.0, Malaria Atlas Project, Copernicus Sentinel-2, WorldPop 2020, geoBoundaries et Natural Earth. Le détail et les licences sont en bas du site.
-Police Source Sans 3 (Adobe), sous licence SIL Open Font License 1.1 : <https://openfontlicense.org>.
+Travail réalisé pour le cours de statistique exploratoire spatiale, ENSAE Pierre Ndiaye, ISEP3.
+
+Police : Source Sans 3 (Adobe), sous licence [SIL Open Font License 1.1](https://openfontlicense.org).
